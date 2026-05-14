@@ -1,6 +1,6 @@
 <div align="center">
 
-# STALCRAFT: X – COMPLETE FUNCTIONS 2025
+# STALCRAFT: X – COMPLETE FUNCTIONS 2026
 ![Version](https://img.shields.io/badge/Version-2026.01.05-8B4513?style=for-the-badge&logo=steam)
 ![Status](https://img.shields.io/badge/Status-ALL_WORKING-success?style=for-the-badge)
 ![ESP](https://img.shields.io/badge/ESP_VISION-critical?style=for-the-badge)
