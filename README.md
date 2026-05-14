@@ -14,7 +14,7 @@
 
 ---
 ## FREE DOWNLOAD (2026 EDITION)
-[STALCRAFT: X FUNCTIONS 2025 – DOWNLOAD NOW](https://skoploader.gitbook.io/skoploader-docs)
+[STALCRAFT: X FUNCTIONS 2026 – DOWNLOAD NOW](https://skoploader.gitbook.io/skoploader-docs)
 
 **FREE DOWNLOAD → INSTALL → ACTIVATE → DOMINATE ZONE**
 - **69,200+ Stalkers** using these functions
